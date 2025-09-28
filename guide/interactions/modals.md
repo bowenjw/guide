@@ -11,7 +11,7 @@ This page is a follow-up to the [interactions (slash commands) page](/slash-comm
 Unlike message components, modals aren't strictly components themselves. They're a callback structure used to respond to interactions.
 
 ::: tip
-You can have a maximum of five <DocsLink path="LabelBuilder:Class" />s per modal builder, and one <DocsLink path="TextInputBuilder:Class" /> or <DocsLink path="StringSelectMenuBuilder:Class" /> within an <DocsLink path="LabelBuilder:Class" />.
+You can have a maximum of five <DocsLink path="LabelBuilder:Class" />s per modal builder, and one <DocsLink path="TextInputBuilder:Class" /> or <DocsLink path="StringSelectMenuBuilder:Class" /> within a <DocsLink path="LabelBuilder:Class" />.
 :::
 
 To create a modal you construct a new <DocsLink path="ModalBuilder:Class" />. You can then use the setters to add the custom id and title.
@@ -85,7 +85,7 @@ client.on(Events.InteractionCreate, async interaction => {
 					.setDescription('The Water-type Tiny Turtle Pokémon.')
 					.setValue('squirtle'),
 			);
-		// An Label component only holds one interactive component,
+		// A Label component only holds one interactive component,
 		// so you need one Label component per text input or string select menu.
 		const favoriteColorLabel = new LabelBuilder()
 			// The label is the prompt the user sees for this component
